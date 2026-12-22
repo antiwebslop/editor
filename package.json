@@ -16,6 +16,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "check": "tsc --noEmit",
+    "test": "node --test test/smoke.test.mjs",
     "start": "node bin/editor.js"
   },
   "engines": {

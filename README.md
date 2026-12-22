@@ -2,18 +2,29 @@
 
 Some changes are hard to prompt: "make the title a bit bigger", "no, a bit less". This editor opens on top of your own site in localhost, you change things like on a canvas, and your coding agent writes them into your code.
 
+![The editor on a pizzeria's site: the title gets bigger and turns red, a button gets new text and swaps places, a note asks for an animation, and the agent writes it all into the code.](media/demo.webp)
+
 ```bash
 npx antiwebslop editor
 ```
 
-Run it in your project's folder with your dev server running. Free, no account.
+Run it in your project's folder with your dev server running. Free, no account. Needs Node 20 or later.
+
+[Try it in your browser](https://antiwebslop.com/en/editor) before installing anything.
 
 ## What you can do
 
-- Move things, and change size, spacing, corners, color, order and text, right on your page.
-- Leave notes on the exact spot, typed or spoken.
-- Compare before and after.
-- Press Send. Then tell your agent "apply the editor request".
+**Change it by hand.** Move things, and change size, spacing, corners, color, order and text, right on your page. Compare before and after whenever you want.
+
+![The title selected, with its panel and the color picker showing the colors already on the page.](media/change.jpg)
+
+**Leave a note.** For what you can't do by hand, on the exact spot, typed or spoken.
+
+![A note on one of the pizza slices, asking for the slices to jump on hover.](media/note.jpg)
+
+**Send it.** Everything goes in one message. Then tell your agent "apply the editor request".
+
+![The list of changes, with the before and after of each one, and the button to send them to the agent.](media/send.jpg)
 
 The editor never touches your files. Send leaves the request in `.antiwebslop/pedido.md` in your project, with the selector, the component and the before and after of each change. Your agent reads it and writes it the way your project already does things. When it's done, the trial comes off the page.
 
@@ -55,7 +66,7 @@ npm start -- 3000
 - `lib/editor.js`: the proxy. `lib/editor/servidor.mjs`: the request file and dictation.
 - `lib/pedido.js`: the `editor_request` tool.
 
-Comments in the code are in Spanish. Issues and pull requests are welcome in English or Spanish.
+Issues and pull requests are welcome, in English or Spanish: [CONTRIBUTING.md](CONTRIBUTING.md) has the details. What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 

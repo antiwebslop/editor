@@ -1,0 +1,14 @@
+# Changelog
+
+Versions match the [`antiwebslop`](https://www.npmjs.com/package/antiwebslop) package on npm.
+
+## 0.3.2
+
+First release with the code open.
+
+- Anonymous usage count, announced the first time it runs and easy to turn off. See [Usage count](README.md#usage-count).
+
+## 0.3.1
+
+- After sending, the trial survives the reload when your agent saves, and comes off the page once the request is done.
+- The panel keeps its own typeface on sites that don't define `--font-sans`.
