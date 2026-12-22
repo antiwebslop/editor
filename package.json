@@ -1,6 +1,6 @@
 {
   "name": "@antiwebslop/editor",
-  "version": "0.3.2",
+  "version": "0.3.4",
   "private": true,
   "description": "A visual editor on top of your own dev server: change your site like a canvas and let your coding agent write it into your code.",
   "type": "module",

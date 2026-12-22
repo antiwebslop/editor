@@ -200,7 +200,10 @@ export function montar({ demo = false, idioma, base = "/api/editor" }: { demo?: 
   // El cambio es suave: mientras dura, todo el editor
   // funde fondo, letra y bordes; la primera vez entra ya en su tono.
   let relojFundido = 0;
+  // Mientras se arrastra no se mira: un bloque oscuro que pasa por encima de
+  // una página clara daba vuelta el editor a mitad del movimiento (21/12/2026).
   const tono = (suave = true) => {
+    if (suave && ocupado) return;
     const claro = paginaClara();
     if (raiz.classList.contains("claro") === claro) return;
     if (suave) {
