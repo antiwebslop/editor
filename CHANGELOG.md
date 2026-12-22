@@ -2,6 +2,10 @@
 
 Versions match the [`antiwebslop`](https://www.npmjs.com/package/antiwebslop) package on npm.
 
+## 0.3.5
+
+- The editor only answers on localhost: a request that arrives with another Host header is refused, WebSocket included.
+
 ## 0.3.4
 
 - The panel no longer flips between light and dark while you drag a block. It settles when you let go.
