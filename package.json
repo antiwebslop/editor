@@ -1,0 +1,28 @@
+{
+  "name": "@antiwebslop/editor",
+  "version": "0.3.2",
+  "private": true,
+  "description": "A visual editor on top of your own dev server: change your site like a canvas and let your coding agent write it into your code.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://antiwebslop.com/en/editor",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/antiwebslop/editor.git"
+  },
+  "bin": {
+    "antiwebslop-editor": "bin/editor.js"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "tsc --noEmit",
+    "start": "node bin/editor.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12",
+    "typescript": "^5.9.0"
+  }
+}

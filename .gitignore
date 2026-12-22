@@ -1,0 +1,4 @@
+node_modules
+lib/editor/editor.js
+.antiwebslop/
+.DS_Store
